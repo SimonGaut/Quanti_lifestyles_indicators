@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this interface or its dataset, please cite it as below."
+type: dataset
+title: "Lifestyle indicators: interactive interface and dataset of the systematic literature review on quantitative representations of lifestyles"
+abstract: >-
+  Interactive interface and dataset accompanying the systematic literature review
+  "Quantitative representations of lifestyles: a systematic literature review".
+  The interface lets users explore the publications and the indicators used to
+  represent lifestyles quantitatively on the demand side.
+authors:
+  - family-names: Gauthier
+    given-names: Simon
+    affiliation: "Research and Development Division, RTE French TSO, Paris La Défense, France; Laboratoire de Génie Industriel, CentraleSupélec, Université Paris-Saclay, Gif-sur-Yvette, France; World Sufficiency Lab, Sciences Po, Paris, France"
+  - family-names: Shoai-Tehrani
+    given-names: Bianka
+    affiliation: "Research and Development Division, RTE French TSO, Paris La Défense, France"
+    # orcid: "https://orcid.org/0009-0004-3038-8090"
+  - family-names: Durante
+    given-names: Alvaro
+    affiliation: "Research and Development Division, RTE French TSO, Paris La Défense, France"
+  - family-names: Da Costa
+    given-names: Pascal
+    affiliation: "Laboratoire de Génie Industriel, CentraleSupélec, Université Paris-Saclay, Gif-sur-Yvette, France"
+    # orcid: "https://orcid.org/0000-0002-5267-7836"
+  - family-names: Saheb
+    given-names: Yamina
+    affiliation: "World Sufficiency Lab, Sciences Po, Paris, France"
+    # orcid: "https://orcid.org/0000-0002-3167-8194"
+keywords:
+  - lifestyles
+  - indicators
+  - systematic literature review
+  - energy demand
+  - sufficiency
+license:
+  - MIT
+  - CC-BY-4.0
+# repository-code: "https://github.com/simongaut/Quanti_lifestyles_indicators"
+# url: "https://simongaut.github.io/Quanti_lifestyles_indicators/"
+# version: "1.0.0"
